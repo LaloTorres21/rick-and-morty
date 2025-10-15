@@ -1,0 +1,97 @@
+.container-filters {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    background-color: #2c914c;
+}
+
+.control-navegacion {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-navegar {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #05478e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-navegar:hover {
+    background-color: #0056b3;
+}
+
+.control-busqueda {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 400px;
+    justify-content: center;
+}
+
+.control-busqueda label {
+    font-weight: 600;
+    color: #333;
+}
+
+.control-busqueda input[type="text"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    flex-grow: 1;
+    max-width: 250px;
+}
+
+.back-home {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f00606;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.back-home:hover {
+    background-color: #d00404;
+}
+
+.page-select-container {
+    display: felx;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    gap: 10px;
+}
+
+.page-select-container label {
+    font-weight: 600;
+    color: white;
+}
+
+.page-select-dropdown {
+    padding: 8px 15px;
+    border: 2px solid #3b82f6;
+    border-radius: 8px;
+    background-color: white;
+    color: #1f2937;
+    font-size: 1em;
+    cursor: pointer;
+    appearance: none;
+    background-image: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%233b82f6%22%20d%3D%22M287%20227.9L155.1%2096.1c-1.8-1.8-4.1-2.7-6.4-2.7s-4.6%20-.9-6.4-2.7L5.4%20227.9c-3.6%203.6-5.4%207.8-5.4%2012.8s1.8%209.2%205.4%2012.8c3.6%203.6%207.8%205.4%2012.8%205.4h256c5%200%209.2-1.8%2012.8-5.4s5.4-7.8%205.4-12.8c0-5-.9-9.2-2.7-12.8z%22%2F%3E%3C%2Fsvg%3E'); 
+    background-repeat: no-repeat;
+    background-position: right 10px top 50%;
+    background-size: 12px auto;
+    padding-right: 35px;
+}
